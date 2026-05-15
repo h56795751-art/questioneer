@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Survey Admin</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body class="admin-page">
+  <main id="loginView" class="login-shell">
+    <form id="loginForm" class="login-card">
+      <div class="admin-language-switch" id="adminLoginLanguage"></div>
+      <p class="eyebrow">Survey Admin</p>
+      <h1 data-admin-i18n="loginTitle">管理员登录</h1>
+      <label>
+        <span data-admin-i18n="username">账号</span>
+        <input id="username" autocomplete="username" required>
+      </label>
+      <label>
+        <span data-admin-i18n="password">密码</span>
+        <input id="password" type="password" autocomplete="current-password" required>
+      </label>
+      <button class="primary-button" type="submit" data-admin-i18n="login">登录</button>
+      <p id="loginMessage" class="form-message"></p>
+    </form>
+  </main>
+
+  <main id="dashboardView" class="admin-shell hidden">
+    <header class="admin-topbar">
+      <div>
+        <p class="eyebrow">AI Chat Survey</p>
+        <h1 data-admin-i18n="dashboardTitle">问卷数据后台</h1>
+      </div>
+      <div class="topbar-actions">
+        <div class="admin-language-switch" id="adminDashboardLanguage"></div>
+        <a class="ghost-button" href="/" target="_blank" data-admin-i18n="openSurvey">打开问卷</a>
+        <button id="logoutBtn" class="ghost-button" type="button" data-admin-i18n="logout">退出</button>
+      </div>
+    </header>
+
+    <section class="metric-grid">
+      <article><span data-admin-i18n="totalSubmissions">总提交</span><strong id="metricTotal">0</strong></article>
+      <article><span data-admin-i18n="todaySubmissions">今日提交</span><strong id="metricToday">0</strong></article>
+      <article><span data-admin-i18n="selectedAppsMetric">平台选择数</span><strong id="metricPlatforms">0</strong></article>
+      <article><span data-admin-i18n="averageAnswers">平均完成题数</span><strong id="metricAverage">0</strong></article>
+    </section>
+
+    <section class="admin-tools">
+      <input id="searchInput" data-admin-placeholder="searchPlaceholder" placeholder="搜索记录、选项或开放题内容">
+      <select id="platformFilter">
+        <option value="" data-admin-i18n="allPlatforms">全部平台</option>
+        <option>LINE</option>
+        <option>微信</option>
+        <option>Instagram</option>
+        <option>WhatsApp</option>
+        <option>Snapchat</option>
+        <option>Discord</option>
+        <option>Twitter</option>
+      </select>
+      <input id="fromDate" type="date" aria-label="Start date">
+      <input id="toDate" type="date" aria-label="End date">
+      <button id="refreshBtn" class="ghost-button" type="button" data-admin-i18n="refresh">刷新</button>
+      <button id="exportBtn" class="primary-button" type="button" data-admin-i18n="exportExcel">导出 Excel</button>
+      <p id="exportMessage" class="export-message" aria-live="polite"></p>
+    </section>
+
+    <section class="visual-grid">
+      <article class="panel">
+        <div class="panel-header">
+          <div>
+            <h2 data-admin-i18n="barChartTitle">题目选项统计</h2>
+            <p data-admin-i18n="barChartDesc">单选题显示饼状图，多选题显示纵向柱状图</p>
+          </div>
+          <select id="chartQuestion"></select>
+        </div>
+        <div id="barChart" class="bar-chart"></div>
+      </article>
+
+      <article class="panel">
+        <div class="panel-header">
+          <div>
+            <h2 data-admin-i18n="pieChartTitle">饼状图统计</h2>
+            <p data-admin-i18n="pieChartDesc">展示平台选择占比分布</p>
+          </div>
+        </div>
+        <div id="distributionChart" class="distribution-chart"></div>
+      </article>
+    </section>
+
+    <section class="admin-grid">
+      <article class="panel">
+        <div class="panel-header">
+          <div>
+            <h2 data-admin-i18n="recordsTitle">作答记录</h2>
+            <p id="tableCount">0 条记录</p>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th data-admin-i18n="submittedAt">提交时间</th>
+                <th data-admin-i18n="identity">身份</th>
+                <th data-admin-i18n="currentApps">正在使用</th>
+                <th data-admin-i18n="mostFrequent">最常用</th>
+                <th data-admin-i18n="dailyUsage">每日时长</th>
+                <th data-admin-i18n="actions">操作</th>
+              </tr>
+            </thead>
+            <tbody id="recordsTable"></tbody>
+          </table>
+        </div>
+      </article>
+    </section>
+
+    <section id="detailPanel" class="detail-panel hidden" aria-live="polite">
+      <div class="detail-card">
+        <button id="closeDetail" class="icon-button" type="button" aria-label="Close">x</button>
+        <h2 data-admin-i18n="detailTitle">完整作答详情</h2>
+        <p id="detailMeta"></p>
+        <div id="detailBody"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="/questions.js"></script>
+  <script src="/i18n.js"></script>
+  <script src="/admin.js"></script>
+</body>
+</html>

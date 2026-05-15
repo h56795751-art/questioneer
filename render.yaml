@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: ritsumeikan-ai-chat-survey
+    runtime: node
+    plan: starter
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: ADMIN_USER
+        value: admin
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: DATA_DIR
+        value: /opt/data
+    disk:
+      name: survey-data
+      mountPath: /opt/data
+      sizeGB: 5

@@ -1,0 +1,2309 @@
+[
+  {
+    "id": "86f8e32d-6511-4039-b3d6-a7eb04470333",
+    "submittedAt": "2026-05-14T07:32:41.873Z",
+    "ip": "127.0.0.1",
+    "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 26_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 MicroMessenger/8.0.73(0x18004927) NetType/WIFI Language/zh_CN",
+    "meta": {
+      "language": "zh",
+      "url": "https://logs-exempt-realtors-jon.trycloudflare.com/?lang=zh",
+      "submittedClientAt": "2026-05-14T07:32:42.001Z"
+    },
+    "answers": {
+      "q_age": {
+        "question": "年龄",
+        "questionDisplay": "年龄",
+        "type": "text",
+        "value": "24",
+        "display": "24",
+        "language": "zh"
+      },
+      "q_identity": {
+        "question": "在校身份",
+        "questionDisplay": "在校身份",
+        "type": "radio",
+        "value": "学部生",
+        "display": "学部生",
+        "language": "zh"
+      },
+      "q_undergrad_faculty": {
+        "question": "【学部生限定】所属学部",
+        "questionDisplay": "【学部生限定】所属学部",
+        "type": "radio",
+        "value": "その他",
+        "display": "その他",
+        "language": "zh"
+      },
+      "q_gender": {
+        "question": "性别",
+        "questionDisplay": "性别",
+        "type": "radio",
+        "value": "男",
+        "display": "男",
+        "language": "zh"
+      },
+      "q_nationality": {
+        "question": "国籍",
+        "questionDisplay": "国籍",
+        "type": "text",
+        "value": "中国",
+        "display": "中国",
+        "language": "zh"
+      },
+      "q_current_apps": {
+        "question": "你正在使用的即时通讯/社交软件有哪些？",
+        "questionDisplay": "你正在使用的即时通讯/社交软件有哪些？",
+        "type": "checkbox",
+        "values": [
+          "LINE",
+          "WeChat（微信）",
+          "WhatsApp",
+          "Instagram（DM）"
+        ],
+        "display": [
+          "LINE",
+          "WeChat（微信）",
+          "WhatsApp",
+          "Instagram（DM）"
+        ],
+        "language": "zh"
+      },
+      "q_most_frequent": {
+        "question": "你最频繁使用的软件是？",
+        "questionDisplay": "你最频繁使用的软件是？",
+        "type": "radio",
+        "value": "LINE",
+        "display": "LINE",
+        "language": "zh"
+      },
+      "q_app_count": {
+        "question": "你同时使用几款即时通讯软件？",
+        "questionDisplay": "你同时使用几款即时通讯软件？",
+        "type": "radio",
+        "value": "4个以上",
+        "display": "4个以上",
+        "language": "zh"
+      },
+      "q_daily_usage": {
+        "question": "平均每日使用时长",
+        "questionDisplay": "平均每日使用时长",
+        "type": "radio",
+        "value": "3～5小时",
+        "display": "3～5小时",
+        "language": "zh"
+      },
+      "q_line_scenes": {
+        "question": "你使用LINE的主要场景？",
+        "questionDisplay": "你使用LINE的主要场景？",
+        "type": "checkbox",
+        "values": [
+          "一对一私聊"
+        ],
+        "display": [
+          "一对一私聊"
+        ],
+        "language": "zh"
+      },
+      "q_line_favorite": {
+        "question": "你最喜欢LINE的功能？",
+        "questionDisplay": "你最喜欢LINE的功能？",
+        "type": "radio",
+        "value": "贴图商店",
+        "display": "贴图商店",
+        "language": "zh"
+      },
+      "q_line_input_ratio": {
+        "question": "你在LINE中打字、表情、语音的使用比例？",
+        "questionDisplay": "你在LINE中打字、表情、语音的使用比例？",
+        "type": "radio",
+        "value": "表情/贴图最多",
+        "display": "表情/贴图最多",
+        "language": "zh"
+      },
+      "q_line_typing_burden": {
+        "question": "在LINE聊天时，你是否觉得打字有负担、想减少输入？",
+        "questionDisplay": "在LINE聊天时，你是否觉得打字有负担、想减少输入？",
+        "type": "radio",
+        "value": "有点负担",
+        "display": "有点负担",
+        "language": "zh"
+      },
+      "q_line_dislike": {
+        "question": "你对LINE最不满意的一点是？",
+        "questionDisplay": "你对LINE最不满意的一点是？",
+        "type": "radio",
+        "value": "群聊混乱",
+        "display": "群聊混乱",
+        "language": "zh"
+      },
+      "q_wechat_scenes": {
+        "question": "你使用WeChat的主要场景？",
+        "questionDisplay": "你使用WeChat的主要场景？",
+        "type": "checkbox",
+        "values": [
+          "朋友圈"
+        ],
+        "display": [
+          "朋友圈"
+        ],
+        "language": "zh"
+      },
+      "q_wechat_rely": {
+        "question": "你最依赖微信的功能？",
+        "questionDisplay": "你最依赖微信的功能？",
+        "type": "radio",
+        "value": "微信支付",
+        "display": "微信支付",
+        "language": "zh"
+      },
+      "q_wechat_input_ratio": {
+        "question": "你在微信中打字、表情、语音的使用比例？",
+        "questionDisplay": "你在微信中打字、表情、语音的使用比例？",
+        "type": "radio",
+        "value": "表情最多",
+        "display": "表情最多",
+        "language": "zh"
+      },
+      "q_wechat_typing_burden": {
+        "question": "使用微信时，你觉得打字麻烦、影响效率吗？",
+        "questionDisplay": "使用微信时，你觉得打字麻烦、影响效率吗？",
+        "type": "radio",
+        "value": "一般",
+        "display": "一般",
+        "language": "zh"
+      },
+      "q_wechat_dislike": {
+        "question": "你对微信最不满意的是？",
+        "questionDisplay": "你对微信最不满意的是？",
+        "type": "radio",
+        "value": "朋友圈广告多",
+        "display": "朋友圈广告多",
+        "language": "zh"
+      },
+      "q_instagram_purpose": {
+        "question": "你使用IG的主要目的？",
+        "questionDisplay": "你使用IG的主要目的？",
+        "type": "checkbox",
+        "values": [
+          "浏览动态/新闻"
+        ],
+        "display": [
+          "浏览动态/新闻"
+        ],
+        "language": "zh"
+      },
+      "q_instagram_favorite": {
+        "question": "你最喜欢IG的独有特色？",
+        "questionDisplay": "你最喜欢IG的独有特色？",
+        "type": "radio",
+        "value": "滤镜/拍照效果",
+        "display": "滤镜/拍照效果",
+        "language": "zh"
+      },
+      "q_instagram_chat_or_content": {
+        "question": "你在IG中聊天多还是刷内容多？",
+        "questionDisplay": "你在IG中聊天多还是刷内容多？",
+        "type": "radio",
+        "value": "刷内容为主",
+        "display": "刷内容为主",
+        "language": "zh"
+      },
+      "q_instagram_typing_burden": {
+        "question": "在IG私信里，你觉得打字麻烦、影响效率吗？",
+        "questionDisplay": "在IG私信里，你觉得打字麻烦、影响效率吗？",
+        "type": "radio",
+        "value": "不麻烦",
+        "display": "不麻烦",
+        "language": "zh"
+      },
+      "q_instagram_dislike": {
+        "question": "你对IG最不满意的是？",
+        "questionDisplay": "你对IG最不满意的是？",
+        "type": "radio",
+        "value": "算法推荐乱",
+        "display": "算法推荐乱",
+        "language": "zh"
+      },
+      "q_whatsapp_scenes": {
+        "question": "你使用WhatsApp的主要场景？",
+        "questionDisplay": "你使用WhatsApp的主要场景？",
+        "type": "checkbox",
+        "values": [
+          "国际聊天"
+        ],
+        "display": [
+          "国际聊天"
+        ],
+        "language": "zh"
+      },
+      "q_whatsapp_favorite": {
+        "question": "你最喜欢WhatsApp的独有特点？",
+        "questionDisplay": "你最喜欢WhatsApp的独有特点？",
+        "type": "radio",
+        "value": "通话清晰",
+        "display": "通话清晰",
+        "language": "zh"
+      },
+      "q_whatsapp_quick_reply": {
+        "question": "在WhatsApp聊天中，你希望减少打字、多用快捷回复吗？",
+        "questionDisplay": "在WhatsApp聊天中，你希望减少打字、多用快捷回复吗？",
+        "type": "radio",
+        "value": "非常希望",
+        "display": "非常希望",
+        "language": "zh"
+      },
+      "q_whatsapp_dislike": {
+        "question": "你对WhatsApp最不满意的是？",
+        "questionDisplay": "你对WhatsApp最不满意的是？",
+        "type": "radio",
+        "value": "云存储有限",
+        "display": "云存储有限",
+        "language": "zh"
+      },
+      "q_chat_pain": {
+        "question": "你在聊天中最烦恼的是？",
+        "questionDisplay": "你在聊天中最烦恼的是？",
+        "type": "checkbox",
+        "values": [
+          "回复消息不知如何措辞"
+        ],
+        "display": [
+          "回复消息不知如何措辞"
+        ],
+        "language": "zh"
+      },
+      "q_priority_problem": {
+        "question": "你最想优先解决哪一个？",
+        "questionDisplay": "你最想优先解决哪一个？",
+        "type": "radio",
+        "value": "自动翻译",
+        "display": "自动翻译",
+        "language": "zh"
+      },
+      "q_schedule_management": {
+        "question": "你目前如何管理日程与待办事项？",
+        "questionDisplay": "你目前如何管理日程与待办事项？",
+        "type": "checkbox",
+        "values": [
+          "Notion/备忘录/滴答清单等工具"
+        ],
+        "display": [
+          "Notion/备忘录/滴答清单等工具"
+        ],
+        "language": "zh"
+      },
+      "q_ai_reply_suggestion": {
+        "question": "你希望AI根据上下文自动推荐回复，点一下就发送吗？",
+        "questionDisplay": "你希望AI根据上下文自动推荐回复，点一下就发送吗？",
+        "type": "radio",
+        "value": "希望",
+        "display": "希望",
+        "language": "zh"
+      },
+      "q_ai_sentence_complete": {
+        "question": "你希望打几个字AI就自动补全完整句子吗？",
+        "questionDisplay": "你希望打几个字AI就自动补全完整句子吗？",
+        "type": "radio",
+        "value": "一般",
+        "display": "一般",
+        "language": "zh"
+      },
+      "q_ai_meme": {
+        "question": "你希望AI根据聊天内容实时生成表情包吗？",
+        "questionDisplay": "你希望AI根据聊天内容实时生成表情包吗？",
+        "type": "radio",
+        "value": "希望",
+        "display": "希望",
+        "language": "zh"
+      },
+      "q_ai_background": {
+        "question": "你希望聊天背景随上下文自动切换，增加趣味性吗？",
+        "questionDisplay": "你希望聊天背景随上下文自动切换，增加趣味性吗？",
+        "type": "radio",
+        "value": "不希望",
+        "display": "不希望",
+        "language": "zh"
+      },
+      "q_ai_assistant_window": {
+        "question": "你希望有独立AI助手窗口，帮你处理信息、辅助聊天吗？",
+        "questionDisplay": "你希望有独立AI助手窗口，帮你处理信息、辅助聊天吗？",
+        "type": "radio",
+        "value": "希望",
+        "display": "希望",
+        "language": "zh"
+      },
+      "q_ai_memory": {
+        "question": "你希望AI记住你的习惯、任务、偏好，像个人助理吗？",
+        "questionDisplay": "你希望AI记住你的习惯、任务、偏好，像个人助理吗？",
+        "type": "radio",
+        "value": "一般",
+        "display": "一般",
+        "language": "zh"
+      },
+      "q_ai_context_popup": {
+        "question": "当聊天提到时间/地点/计划时，AI自动弹出：设置提醒？查地铁？建议起床/出门时间？你希望吗？",
+        "questionDisplay": "当聊天提到时间/地点/计划时，AI自动弹出：设置提醒？查地铁？建议起床/出门时间？你希望吗？",
+        "type": "radio",
+        "value": "一般",
+        "display": "一般",
+        "language": "zh"
+      },
+      "q_ai_auto_actions": {
+        "question": "你希望AI自动帮你做什么？",
+        "questionDisplay": "你希望AI自动帮你做什么？",
+        "type": "checkbox",
+        "values": [
+          "设置闹钟、提醒、日程"
+        ],
+        "display": [
+          "设置闹钟、提醒、日程"
+        ],
+        "language": "zh"
+      },
+      "q_privacy_care": {
+        "question": "你在意聊天隐私吗？",
+        "questionDisplay": "你在意聊天隐私吗？",
+        "type": "radio",
+        "value": "在意",
+        "display": "在意",
+        "language": "zh"
+      },
+      "q_allow_context": {
+        "question": "为了AI智能服务，你允许读取聊天上下文吗？",
+        "questionDisplay": "为了AI智能服务，你允许读取聊天上下文吗？",
+        "type": "radio",
+        "value": "有点担心",
+        "display": "有点担心",
+        "language": "zh"
+      },
+      "q_bad_network": {
+        "question": "你是否经常遇到网络差、消息发不出去的情况？（如郊外、地下、club、活动现场等）",
+        "questionDisplay": "你是否经常遇到网络差、消息发不出去的情况？（如郊外、地下、club、活动现场等）",
+        "type": "radio",
+        "value": "偶尔遇到",
+        "display": "偶尔遇到",
+        "language": "zh"
+      },
+      "q_need_offline_chat": {
+        "question": "你是否需要一款在没有网络的情况下，也能正常发送消息的聊天工具？",
+        "questionDisplay": "你是否需要一款在没有网络的情况下，也能正常发送消息的聊天工具？",
+        "type": "radio",
+        "value": "一般",
+        "display": "一般",
+        "language": "zh"
+      },
+      "q_ai_operate_phone": {
+        "question": "你希望聊天工具里的AI可以操作你的手机、帮你执行功能吗？（如打开地图、设置闹钟、发送信息）",
+        "questionDisplay": "你希望聊天工具里的AI可以操作你的手机、帮你执行功能吗？（如打开地图、设置闹钟、发送信息）",
+        "type": "radio",
+        "value": "一般",
+        "display": "一般",
+        "language": "zh"
+      },
+      "q_accept_phone_data": {
+        "question": "你接受AI调用你的手机的日历、定位、相册吗？",
+        "questionDisplay": "你接受AI调用你的手机的日历、定位、相册吗？",
+        "type": "radio",
+        "value": "有点担心",
+        "display": "有点担心",
+        "language": "zh"
+      },
+      "q_software_traits": {
+        "question": "你最看重聊天软件的哪些特质？",
+        "questionDisplay": "你最看重聊天软件的哪些特质？",
+        "type": "checkbox",
+        "values": [
+          "语音/视频稳定"
+        ],
+        "display": [
+          "语音/视频稳定"
+        ],
+        "language": "zh"
+      },
+      "q_product_use_intent": {
+        "question": "如果有这款AI辅助聊天+智能助手+自动化工具，你会使用吗？",
+        "questionDisplay": "如果有这款AI辅助聊天+智能助手+自动化工具，你会使用吗？",
+        "type": "radio",
+        "value": "不确定",
+        "display": "不确定",
+        "language": "zh"
+      },
+      "q_top_three_features": {
+        "question": "你最想要哪3个功能？",
+        "questionDisplay": "你最想要哪3个功能？",
+        "type": "checkbox",
+        "values": [
+          "自动生成表情包"
+        ],
+        "display": [
+          "自动生成表情包"
+        ],
+        "language": "zh"
+      },
+      "q_biggest_complaint": {
+        "question": "你对现在的聊天工具最大的意见是什么？",
+        "questionDisplay": "你对现在的聊天工具最大的意见是什么？",
+        "type": "textarea",
+        "value": "1",
+        "display": "1",
+        "language": "zh"
+      },
+      "q_new_tool_features": {
+        "question": "如果出现一个新的聊天工具，你最希望它有哪些功能？",
+        "questionDisplay": "如果出现一个新的聊天工具，你最希望它有哪些功能？",
+        "type": "textarea",
+        "value": "1",
+        "display": "1",
+        "language": "zh"
+      },
+      "q_ai_im_expectation": {
+        "question": "如果 AI 被引入即时通讯软件中，你最希望它帮助你完成什么？为什么？",
+        "questionDisplay": "如果 AI 被引入即时通讯软件中，你最希望它帮助你完成什么？为什么？",
+        "type": "textarea",
+        "value": "1",
+        "display": "1",
+        "language": "zh"
+      }
+    }
+  },
+  {
+    "id": "16e71ec3-60dc-4d57-806d-d2cfc20f19e7",
+    "submittedAt": "2026-05-14T13:09:03.455Z",
+    "ip": "127.0.0.1",
+    "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 26_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 MicroMessenger/8.0.73(0x18004927) NetType/WIFI Language/zh_CN",
+    "meta": {
+      "language": "zh",
+      "url": "https://logs-exempt-realtors-jon.trycloudflare.com/",
+      "submittedClientAt": "2026-05-14T13:09:03.150Z"
+    },
+    "answers": {
+      "q_age": {
+        "question": "年龄",
+        "questionDisplay": "年龄",
+        "type": "text",
+        "value": "24",
+        "display": "24",
+        "language": "zh"
+      },
+      "q_identity": {
+        "question": "在校身份",
+        "questionDisplay": "在校身份",
+        "type": "radio",
+        "value": "学部生",
+        "display": "学部生",
+        "language": "zh"
+      },
+      "q_undergrad_faculty": {
+        "question": "【学部生限定】所属学部",
+        "questionDisplay": "【学部生限定】所属学部",
+        "type": "radio",
+        "value": "政策科学部",
+        "display": "政策科学部",
+        "language": "zh"
+      },
+      "q_gender": {
+        "question": "性别",
+        "questionDisplay": "性别",
+        "type": "radio",
+        "value": "男",
+        "display": "男",
+        "language": "zh"
+      },
+      "q_nationality": {
+        "question": "国籍",
+        "questionDisplay": "国籍",
+        "type": "text",
+        "value": "中国",
+        "display": "中国",
+        "language": "zh"
+      },
+      "q_current_apps": {
+        "question": "你正在使用的即时通讯社交软件有哪些？",
+        "questionDisplay": "你正在使用的即时通讯社交软件有哪些？",
+        "type": "checkbox",
+        "values": [
+          "微信",
+          "Instagram",
+          "Discord",
+          "Snapchat",
+          "LINE"
+        ],
+        "display": [
+          "微信",
+          "Instagram",
+          "Discord",
+          "Snapchat",
+          "LINE"
+        ],
+        "language": "zh"
+      },
+      "q_most_frequent": {
+        "question": "你最频繁使用的软件是？",
+        "questionDisplay": "你最频繁使用的软件是？",
+        "type": "radio",
+        "value": "微信",
+        "display": "微信",
+        "language": "zh"
+      },
+      "q_app_count": {
+        "question": "你同时使用几款即时通讯软件？",
+        "questionDisplay": "你同时使用几款即时通讯软件？",
+        "type": "radio",
+        "value": "4个以上",
+        "display": "4个以上",
+        "language": "zh"
+      },
+      "q_daily_usage": {
+        "question": "平均每日使用时长",
+        "questionDisplay": "平均每日使用时长",
+        "type": "radio",
+        "value": "1～3小时",
+        "display": "1～3小时",
+        "language": "zh"
+      },
+      "q_line_scenes": {
+        "question": "你使用LINE的主要场景？",
+        "questionDisplay": "你使用LINE的主要场景？",
+        "type": "checkbox",
+        "values": [
+          "班级/社团/打工群通知"
+        ],
+        "display": [
+          "班级/社团/打工群通知"
+        ],
+        "language": "zh"
+      },
+      "q_line_favorite": {
+        "question": "你最喜欢LINE的功能？",
+        "questionDisplay": "你最喜欢LINE的功能？",
+        "type": "radio",
+        "value": "官方账号通知",
+        "display": "官方账号通知",
+        "language": "zh"
+      },
+      "q_line_input_ratio": {
+        "question": "你在LINE中打字、表情、语音的使用比例？",
+        "questionDisplay": "你在LINE中打字、表情、语音的使用比例？",
+        "type": "radio",
+        "value": "打字最多",
+        "display": "打字最多",
+        "language": "zh"
+      },
+      "q_line_typing_burden": {
+        "question": "在LINE聊天时，你是否觉得打字有负担、想减少输入？",
+        "questionDisplay": "在LINE聊天时，你是否觉得打字有负担、想减少输入？",
+        "type": "radio",
+        "value": "有点负担",
+        "display": "有点负担",
+        "language": "zh"
+      },
+      "q_line_dislike": {
+        "question": "你对LINE最不满意的一点是？",
+        "questionDisplay": "你对LINE最不满意的一点是？",
+        "type": "radio",
+        "value": "群聊混乱",
+        "display": "群聊混乱",
+        "language": "zh"
+      },
+      "q_wechat_scenes": {
+        "question": "你使用WeChat的主要场景？",
+        "questionDisplay": "你使用WeChat的主要场景？",
+        "type": "checkbox",
+        "values": [
+          "私聊"
+        ],
+        "display": [
+          "私聊"
+        ],
+        "language": "zh"
+      },
+      "q_wechat_rely": {
+        "question": "你最依赖微信的功能？",
+        "questionDisplay": "你最依赖微信的功能？",
+        "type": "radio",
+        "value": "微信支付",
+        "display": "微信支付",
+        "language": "zh"
+      },
+      "q_wechat_input_ratio": {
+        "question": "你在微信中打字、表情、语音的使用比例？",
+        "questionDisplay": "你在微信中打字、表情、语音的使用比例？",
+        "type": "radio",
+        "value": "打字最多",
+        "display": "打字最多",
+        "language": "zh"
+      },
+      "q_wechat_typing_burden": {
+        "question": "使用微信时，你觉得打字麻烦、影响效率吗？",
+        "questionDisplay": "使用微信时，你觉得打字麻烦、影响效率吗？",
+        "type": "radio",
+        "value": "有点麻烦",
+        "display": "有点麻烦",
+        "language": "zh"
+      },
+      "q_wechat_dislike": {
+        "question": "你对微信最不满意的是？",
+        "questionDisplay": "你对微信最不满意的是？",
+        "type": "radio",
+        "value": "无不满",
+        "display": "无不满",
+        "language": "zh"
+      },
+      "q_instagram_purpose": {
+        "question": "你使用IG的主要目的？",
+        "questionDisplay": "你使用IG的主要目的？",
+        "type": "checkbox",
+        "values": [
+          "DM私信聊天"
+        ],
+        "display": [
+          "DM私信聊天"
+        ],
+        "language": "zh"
+      },
+      "q_instagram_favorite": {
+        "question": "你最喜欢IG的独有特色？",
+        "questionDisplay": "你最喜欢IG的独有特色？",
+        "type": "radio",
+        "value": "探索页推荐",
+        "display": "探索页推荐",
+        "language": "zh"
+      },
+      "q_instagram_chat_or_content": {
+        "question": "你在IG中聊天多还是刷内容多？",
+        "questionDisplay": "你在IG中聊天多还是刷内容多？",
+        "type": "radio",
+        "value": "聊天为主",
+        "display": "聊天为主",
+        "language": "zh"
+      },
+      "q_instagram_typing_burden": {
+        "question": "在IG私信里，你觉得打字麻烦、影响效率吗？",
+        "questionDisplay": "在IG私信里，你觉得打字麻烦、影响效率吗？",
+        "type": "radio",
+        "value": "有点麻烦",
+        "display": "有点麻烦",
+        "language": "zh"
+      },
+      "q_instagram_dislike": {
+        "question": "你对IG最不满意的是？",
+        "questionDisplay": "你对IG最不满意的是？",
+        "type": "radio",
+        "value": "DM功能弱",
+        "display": "DM功能弱",
+        "language": "zh"
+      },
+      "q_snapchat_purpose": {
+        "question": "你使用Snapchat的主要目的？",
+        "questionDisplay": "你使用Snapchat的主要目的？",
+        "type": "checkbox",
+        "values": [
+          "特效拍照/短视频",
+          "阅后即焚聊天"
+        ],
+        "display": [
+          "特效拍照/短视频",
+          "阅后即焚聊天"
+        ],
+        "language": "zh"
+      },
+      "q_snapchat_favorite": {
+        "question": "你最喜欢Snap的独有功能？",
+        "questionDisplay": "你最喜欢Snap的独有功能？",
+        "type": "radio",
+        "value": "镜头特效(Lenses)",
+        "display": "镜头特效(Lenses)",
+        "language": "zh"
+      },
+      "q_snapchat_more_used": {
+        "question": "你在Snap里更常用？",
+        "questionDisplay": "你在Snap里更常用？",
+        "type": "radio",
+        "value": "聊天打字",
+        "display": "聊天打字",
+        "language": "zh"
+      },
+      "q_snapchat_typing_burden": {
+        "question": "在Snap中，你觉得打字麻烦、影响效率吗？",
+        "questionDisplay": "在Snap中，你觉得打字麻烦、影响效率吗？",
+        "type": "radio",
+        "value": "有点麻烦",
+        "display": "有点麻烦",
+        "language": "zh"
+      },
+      "q_snapchat_dislike": {
+        "question": "你对Snap最不满意的是？",
+        "questionDisplay": "你对Snap最不满意的是？",
+        "type": "radio",
+        "value": "界面复杂",
+        "display": "界面复杂",
+        "language": "zh"
+      },
+      "q_discord_scenes": {
+        "question": "你使用Discord的主要场景？",
+        "questionDisplay": "你使用Discord的主要场景？",
+        "type": "checkbox",
+        "values": [
+          "游戏社群聊天"
+        ],
+        "display": [
+          "游戏社群聊天"
+        ],
+        "language": "zh"
+      },
+      "q_discord_advantage": {
+        "question": "你最看重Discord的独有优势？",
+        "questionDisplay": "你最看重Discord的独有优势？",
+        "type": "radio",
+        "value": "社区自由度高",
+        "display": "社区自由度高",
+        "language": "zh"
+      },
+      "q_discord_more_used": {
+        "question": "你在Discord更常用？",
+        "questionDisplay": "你在Discord更常用？",
+        "type": "radio",
+        "value": "文字",
+        "display": "文字",
+        "language": "zh"
+      },
+      "q_discord_typing_burden": {
+        "question": "在Discord聊天时，你觉得打字麻烦、影响效率吗？",
+        "questionDisplay": "在Discord聊天时，你觉得打字麻烦、影响效率吗？",
+        "type": "radio",
+        "value": "有点麻烦",
+        "display": "有点麻烦",
+        "language": "zh"
+      },
+      "q_discord_dislike": {
+        "question": "你对Discord最不满意的是？",
+        "questionDisplay": "你对Discord最不满意的是？",
+        "type": "radio",
+        "value": "手机端难用",
+        "display": "手机端难用",
+        "language": "zh"
+      },
+      "q_chat_pain": {
+        "question": "你在聊天中最烦恼的是？",
+        "questionDisplay": "你在聊天中最烦恼的是？",
+        "type": "checkbox",
+        "values": [
+          "打字太麻烦、太慢",
+          "外语看不懂、要翻译",
+          "群消息太长、没时间看完",
+          "消息太多、找不到重要内容",
+          "回复消息不知如何措辞",
+          "忘记约定、时间、地点",
+          "手动查地图、地铁、交通",
+          "手动设置闹钟、日程、待办",
+          "多个APP来回切换",
+          "通知杂乱"
+        ],
+        "display": [
+          "打字太麻烦、太慢",
+          "外语看不懂、要翻译",
+          "群消息太长、没时间看完",
+          "消息太多、找不到重要内容",
+          "回复消息不知如何措辞",
+          "忘记约定、时间、地点",
+          "手动查地图、地铁、交通",
+          "手动设置闹钟、日程、待办",
+          "多个APP来回切换",
+          "通知杂乱"
+        ],
+        "language": "zh"
+      },
+      "q_priority_problem": {
+        "question": "你最想优先解决哪一个？",
+        "questionDisplay": "你最想优先解决哪一个？",
+        "type": "radio",
+        "value": "消息整合，不切换APP",
+        "display": "消息整合，不切换APP",
+        "language": "zh"
+      },
+      "q_schedule_management": {
+        "question": "你目前如何管理日程与待办事项？",
+        "questionDisplay": "你目前如何管理日程与待办事项？",
+        "type": "checkbox",
+        "values": [
+          "手机自带日历/提醒事项",
+          "纸质手账/便签"
+        ],
+        "display": [
+          "手机自带日历/提醒事项",
+          "纸质手账/便签"
+        ],
+        "language": "zh"
+      },
+      "q_ai_reply_suggestion": {
+        "question": "你希望AI根据上下文自动推荐回复，点一下就发送吗？",
+        "questionDisplay": "你希望AI根据上下文自动推荐回复，点一下就发送吗？",
+        "type": "radio",
+        "value": "希望",
+        "display": "希望",
+        "language": "zh"
+      },
+      "q_ai_sentence_complete": {
+        "question": "你希望打几个字AI就自动补全完整句子吗？",
+        "questionDisplay": "你希望打几个字AI就自动补全完整句子吗？",
+        "type": "radio",
+        "value": "希望",
+        "display": "希望",
+        "language": "zh"
+      },
+      "q_ai_meme": {
+        "question": "你希望AI根据聊天内容实时生成表情包吗？",
+        "questionDisplay": "你希望AI根据聊天内容实时生成表情包吗？",
+        "type": "radio",
+        "value": "希望",
+        "display": "希望",
+        "language": "zh"
+      },
+      "q_ai_background": {
+        "question": "你希望聊天背景随上下文自动切换，增加趣味性吗？",
+        "questionDisplay": "你希望聊天背景随上下文自动切换，增加趣味性吗？",
+        "type": "radio",
+        "value": "希望",
+        "display": "希望",
+        "language": "zh"
+      },
+      "q_ai_assistant_window": {
+        "question": "你希望有独立AI助手窗口，帮你处理信息、辅助聊天吗？",
+        "questionDisplay": "你希望有独立AI助手窗口，帮你处理信息、辅助聊天吗？",
+        "type": "radio",
+        "value": "希望",
+        "display": "希望",
+        "language": "zh"
+      },
+      "q_ai_memory": {
+        "question": "你希望AI记住你的习惯、任务、偏好，像个人助理吗？",
+        "questionDisplay": "你希望AI记住你的习惯、任务、偏好，像个人助理吗？",
+        "type": "radio",
+        "value": "希望",
+        "display": "希望",
+        "language": "zh"
+      },
+      "q_ai_context_popup": {
+        "question": "当聊天提到时间/地点/计划时，AI自动弹出：设置提醒？查地铁？建议起床/出门时间？你希望吗？",
+        "questionDisplay": "当聊天提到时间/地点/计划时，AI自动弹出：设置提醒？查地铁？建议起床/出门时间？你希望吗？",
+        "type": "radio",
+        "value": "希望",
+        "display": "希望",
+        "language": "zh"
+      },
+      "q_ai_auto_actions": {
+        "question": "你希望AI自动帮你做什么？",
+        "questionDisplay": "你希望AI自动帮你做什么？",
+        "type": "checkbox",
+        "values": [
+          "翻译对话"
+        ],
+        "display": [
+          "翻译对话"
+        ],
+        "language": "zh"
+      },
+      "q_privacy_care": {
+        "question": "你在意聊天隐私吗？",
+        "questionDisplay": "你在意聊天隐私吗？",
+        "type": "radio",
+        "value": "在意",
+        "display": "在意",
+        "language": "zh"
+      },
+      "q_allow_context": {
+        "question": "为了AI智能服务，你允许读取聊天上下文吗？",
+        "questionDisplay": "为了AI智能服务，你允许读取聊天上下文吗？",
+        "type": "radio",
+        "value": "有点担心",
+        "display": "有点担心",
+        "language": "zh"
+      },
+      "q_bad_network": {
+        "question": "你是否经常遇到网络差、消息发不出去的情况？（如郊外、地下、club、活动现场等）",
+        "questionDisplay": "你是否经常遇到网络差、消息发不出去的情况？（如郊外、地下、club、活动现场等）",
+        "type": "radio",
+        "value": "偶尔遇到",
+        "display": "偶尔遇到",
+        "language": "zh"
+      },
+      "q_need_offline_chat": {
+        "question": "你是否需要一款在没有网络的情况下，也能正常发送消息的聊天工具？",
+        "questionDisplay": "你是否需要一款在没有网络的情况下，也能正常发送消息的聊天工具？",
+        "type": "radio",
+        "value": "非常需要",
+        "display": "非常需要",
+        "language": "zh"
+      },
+      "q_ai_operate_phone": {
+        "question": "你希望聊天工具里的AI可以操作你的手机、帮你执行功能吗？（如打开地图、设置闹钟、发送信息）",
+        "questionDisplay": "你希望聊天工具里的AI可以操作你的手机、帮你执行功能吗？（如打开地图、设置闹钟、发送信息）",
+        "type": "radio",
+        "value": "希望",
+        "display": "希望",
+        "language": "zh"
+      },
+      "q_accept_phone_data": {
+        "question": "你接受AI调用你的手机的日历、定位、相册吗？",
+        "questionDisplay": "你接受AI调用你的手机的日历、定位、相册吗？",
+        "type": "radio",
+        "value": "可以接受",
+        "display": "可以接受",
+        "language": "zh"
+      },
+      "q_software_traits": {
+        "question": "你最看重聊天软件的哪些特质？",
+        "questionDisplay": "你最看重聊天软件的哪些特质？",
+        "type": "checkbox",
+        "values": [
+          "隐私安全"
+        ],
+        "display": [
+          "隐私安全"
+        ],
+        "language": "zh"
+      },
+      "q_product_use_intent": {
+        "question": "如果有这款AI辅助聊天+智能助手+自动化工具，你会使用吗？",
+        "questionDisplay": "如果有这款AI辅助聊天+智能助手+自动化工具，你会使用吗？",
+        "type": "radio",
+        "value": "可能会",
+        "display": "可能会",
+        "language": "zh"
+      },
+      "q_top_three_features": {
+        "question": "你最想要哪3个功能？",
+        "questionDisplay": "你最想要哪3个功能？",
+        "type": "checkbox",
+        "values": [
+          "AI一键回复，少打字",
+          "AI句子补全",
+          "自动生成表情包"
+        ],
+        "display": [
+          "AI一键回复，少打字",
+          "AI句子补全",
+          "自动生成表情包"
+        ],
+        "language": "zh"
+      },
+      "q_biggest_complaint": {
+        "question": "你对现在的聊天工具最大的意见是什么？",
+        "questionDisplay": "你对现在的聊天工具最大的意见是什么？",
+        "type": "textarea",
+        "value": "1",
+        "display": "1",
+        "language": "zh"
+      },
+      "q_new_tool_features": {
+        "question": "如果出现一个新的聊天工具，你最希望它有哪些功能？",
+        "questionDisplay": "如果出现一个新的聊天工具，你最希望它有哪些功能？",
+        "type": "textarea",
+        "value": "1",
+        "display": "1",
+        "language": "zh"
+      },
+      "q_ai_im_expectation": {
+        "question": "如果 AI 被引入即时通讯软件中，你最希望它帮助你完成什么？为什么？",
+        "questionDisplay": "如果 AI 被引入即时通讯软件中，你最希望它帮助你完成什么？为什么？",
+        "type": "textarea",
+        "value": "1",
+        "display": "1",
+        "language": "zh"
+      }
+    }
+  },
+  {
+    "id": "333aa6a5-a96c-4dbd-ab3d-1fcc2d782ecf",
+    "submittedAt": "2026-05-14T13:12:25.484Z",
+    "ip": "127.0.0.1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 NetType/WIFI MicroMessenger/7.0.20.1781(0x6700143B) WindowsWechat(0x63090a13) UnifiedPCWindowsWechat(0xf254186b) XWEB/19481 Flue",
+    "meta": {
+      "language": "zh",
+      "url": "https://logs-exempt-realtors-jon.trycloudflare.com/?lang=zh",
+      "submittedClientAt": "2026-05-14T13:12:24.845Z"
+    },
+    "answers": {
+      "q_age": {
+        "question": "年龄",
+        "questionDisplay": "年龄",
+        "type": "text",
+        "value": "21",
+        "display": "21",
+        "language": "zh"
+      },
+      "q_identity": {
+        "question": "在校身份",
+        "questionDisplay": "在校身份",
+        "type": "radio",
+        "value": "学部生",
+        "display": "学部生",
+        "language": "zh"
+      },
+      "q_undergrad_faculty": {
+        "question": "【学部生限定】所属学部",
+        "questionDisplay": "【学部生限定】所属学部",
+        "type": "radio",
+        "value": "政策科学部",
+        "display": "政策科学部",
+        "language": "zh"
+      },
+      "q_gender": {
+        "question": "性别",
+        "questionDisplay": "性别",
+        "type": "radio",
+        "value": "男",
+        "display": "男",
+        "language": "zh"
+      },
+      "q_nationality": {
+        "question": "国籍",
+        "questionDisplay": "国籍",
+        "type": "text",
+        "value": "中国",
+        "display": "中国",
+        "language": "zh"
+      },
+      "q_current_apps": {
+        "question": "你正在使用的即时通讯社交软件有哪些？",
+        "questionDisplay": "你正在使用的即时通讯社交软件有哪些？",
+        "type": "checkbox",
+        "values": [
+          "微信"
+        ],
+        "display": [
+          "微信"
+        ],
+        "language": "zh"
+      },
+      "q_most_frequent": {
+        "question": "你最频繁使用的软件是？",
+        "questionDisplay": "你最频繁使用的软件是？",
+        "type": "radio",
+        "value": "Snapchat",
+        "display": "Snapchat",
+        "language": "zh"
+      },
+      "q_app_count": {
+        "question": "你同时使用几款即时通讯软件？",
+        "questionDisplay": "你同时使用几款即时通讯软件？",
+        "type": "radio",
+        "value": "4个以上",
+        "display": "4个以上",
+        "language": "zh"
+      },
+      "q_daily_usage": {
+        "question": "平均每日使用时长",
+        "questionDisplay": "平均每日使用时长",
+        "type": "radio",
+        "value": "1～3小时",
+        "display": "1～3小时",
+        "language": "zh"
+      },
+      "q_wechat_scenes": {
+        "question": "你使用WeChat的主要场景？",
+        "questionDisplay": "你使用WeChat的主要场景？",
+        "type": "checkbox",
+        "values": [
+          "私聊",
+          "朋友圈"
+        ],
+        "display": [
+          "私聊",
+          "朋友圈"
+        ],
+        "language": "zh"
+      },
+      "q_wechat_rely": {
+        "question": "你最依赖微信的功能？",
+        "questionDisplay": "你最依赖微信的功能？",
+        "type": "radio",
+        "value": "公众号/小程序",
+        "display": "公众号/小程序",
+        "language": "zh"
+      },
+      "q_wechat_input_ratio": {
+        "question": "你在微信中打字、表情、语音的使用比例？",
+        "questionDisplay": "你在微信中打字、表情、语音的使用比例？",
+        "type": "radio",
+        "value": "语音最多",
+        "display": "语音最多",
+        "language": "zh"
+      },
+      "q_wechat_typing_burden": {
+        "question": "使用微信时，你觉得打字麻烦、影响效率吗？",
+        "questionDisplay": "使用微信时，你觉得打字麻烦、影响效率吗？",
+        "type": "radio",
+        "value": "有点麻烦",
+        "display": "有点麻烦",
+        "language": "zh"
+      },
+      "q_wechat_dislike": {
+        "question": "你对微信最不满意的是？",
+        "questionDisplay": "你对微信最不满意的是？",
+        "type": "radio",
+        "value": "朋友圈广告多",
+        "display": "朋友圈广告多",
+        "language": "zh"
+      },
+      "q_chat_pain": {
+        "question": "你在聊天中最烦恼的是？",
+        "questionDisplay": "你在聊天中最烦恼的是？",
+        "type": "checkbox",
+        "values": [
+          "消息太多、找不到重要内容",
+          "手动设置闹钟、日程、待办"
+        ],
+        "display": [
+          "消息太多、找不到重要内容",
+          "手动设置闹钟、日程、待办"
+        ],
+        "language": "zh"
+      },
+      "q_priority_problem": {
+        "question": "你最想优先解决哪一个？",
+        "questionDisplay": "你最想优先解决哪一个？",
+        "type": "radio",
+        "value": "自动总结消息",
+        "display": "自动总结消息",
+        "language": "zh"
+      },
+      "q_schedule_management": {
+        "question": "你目前如何管理日程与待办事项？",
+        "questionDisplay": "你目前如何管理日程与待办事项？",
+        "type": "checkbox",
+        "values": [
+          "手机自带日历/提醒事项"
+        ],
+        "display": [
+          "手机自带日历/提醒事项"
+        ],
+        "language": "zh"
+      },
+      "q_ai_reply_suggestion": {
+        "question": "你希望AI根据上下文自动推荐回复，点一下就发送吗？",
+        "questionDisplay": "你希望AI根据上下文自动推荐回复，点一下就发送吗？",
+        "type": "radio",
+        "value": "非常希望",
+        "display": "非常希望",
+        "language": "zh"
+      },
+      "q_ai_sentence_complete": {
+        "question": "你希望打几个字AI就自动补全完整句子吗？",
+        "questionDisplay": "你希望打几个字AI就自动补全完整句子吗？",
+        "type": "radio",
+        "value": "非常希望",
+        "display": "非常希望",
+        "language": "zh"
+      },
+      "q_ai_meme": {
+        "question": "你希望AI根据聊天内容实时生成表情包吗？",
+        "questionDisplay": "你希望AI根据聊天内容实时生成表情包吗？",
+        "type": "radio",
+        "value": "非常希望",
+        "display": "非常希望",
+        "language": "zh"
+      },
+      "q_ai_background": {
+        "question": "你希望聊天背景随上下文自动切换，增加趣味性吗？",
+        "questionDisplay": "你希望聊天背景随上下文自动切换，增加趣味性吗？",
+        "type": "radio",
+        "value": "非常希望",
+        "display": "非常希望",
+        "language": "zh"
+      },
+      "q_ai_assistant_window": {
+        "question": "你希望有独立AI助手窗口，帮你处理信息、辅助聊天吗？",
+        "questionDisplay": "你希望有独立AI助手窗口，帮你处理信息、辅助聊天吗？",
+        "type": "radio",
+        "value": "非常希望",
+        "display": "非常希望",
+        "language": "zh"
+      },
+      "q_ai_memory": {
+        "question": "你希望AI记住你的习惯、任务、偏好，像个人助理吗？",
+        "questionDisplay": "你希望AI记住你的习惯、任务、偏好，像个人助理吗？",
+        "type": "radio",
+        "value": "非常希望",
+        "display": "非常希望",
+        "language": "zh"
+      },
+      "q_ai_context_popup": {
+        "question": "当聊天提到时间/地点/计划时，AI自动弹出：设置提醒？查地铁？建议起床/出门时间？你希望吗？",
+        "questionDisplay": "当聊天提到时间/地点/计划时，AI自动弹出：设置提醒？查地铁？建议起床/出门时间？你希望吗？",
+        "type": "radio",
+        "value": "非常希望",
+        "display": "非常希望",
+        "language": "zh"
+      },
+      "q_ai_auto_actions": {
+        "question": "你希望AI自动帮你做什么？",
+        "questionDisplay": "你希望AI自动帮你做什么？",
+        "type": "checkbox",
+        "values": [
+          "查地图、路线、地铁",
+          "保存约定、任务"
+        ],
+        "display": [
+          "查地图、路线、地铁",
+          "保存约定、任务"
+        ],
+        "language": "zh"
+      },
+      "q_privacy_care": {
+        "question": "你在意聊天隐私吗？",
+        "questionDisplay": "你在意聊天隐私吗？",
+        "type": "radio",
+        "value": "非常在意",
+        "display": "非常在意",
+        "language": "zh"
+      },
+      "q_allow_context": {
+        "question": "为了AI智能服务，你允许读取聊天上下文吗？",
+        "questionDisplay": "为了AI智能服务，你允许读取聊天上下文吗？",
+        "type": "radio",
+        "value": "完全接受",
+        "display": "完全接受",
+        "language": "zh"
+      },
+      "q_bad_network": {
+        "question": "你是否经常遇到网络差、消息发不出去的情况？（如郊外、地下、club、活动现场等）",
+        "questionDisplay": "你是否经常遇到网络差、消息发不出去的情况？（如郊外、地下、club、活动现场等）",
+        "type": "radio",
+        "value": "经常遇到",
+        "display": "经常遇到",
+        "language": "zh"
+      },
+      "q_need_offline_chat": {
+        "question": "你是否需要一款在没有网络的情况下，也能正常发送消息的聊天工具？",
+        "questionDisplay": "你是否需要一款在没有网络的情况下，也能正常发送消息的聊天工具？",
+        "type": "radio",
+        "value": "非常需要",
+        "display": "非常需要",
+        "language": "zh"
+      },
+      "q_ai_operate_phone": {
+        "question": "你希望聊天工具里的AI可以操作你的手机、帮你执行功能吗？（如打开地图、设置闹钟、发送信息）",
+        "questionDisplay": "你希望聊天工具里的AI可以操作你的手机、帮你执行功能吗？（如打开地图、设置闹钟、发送信息）",
+        "type": "radio",
+        "value": "非常希望",
+        "display": "非常希望",
+        "language": "zh"
+      },
+      "q_accept_phone_data": {
+        "question": "你接受AI调用你的手机的日历、定位、相册吗？",
+        "questionDisplay": "你接受AI调用你的手机的日历、定位、相册吗？",
+        "type": "radio",
+        "value": "完全接受",
+        "display": "完全接受",
+        "language": "zh"
+      },
+      "q_software_traits": {
+        "question": "你最看重聊天软件的哪些特质？",
+        "questionDisplay": "你最看重聊天软件的哪些特质？",
+        "type": "checkbox",
+        "values": [
+          "隐私安全",
+          "语音/视频稳定"
+        ],
+        "display": [
+          "隐私安全",
+          "语音/视频稳定"
+        ],
+        "language": "zh"
+      },
+      "q_product_use_intent": {
+        "question": "如果有这款AI辅助聊天+智能助手+自动化工具，你会使用吗？",
+        "questionDisplay": "如果有这款AI辅助聊天+智能助手+自动化工具，你会使用吗？",
+        "type": "radio",
+        "value": "一定会",
+        "display": "一定会",
+        "language": "zh"
+      },
+      "q_top_three_features": {
+        "question": "你最想要哪3个功能？",
+        "questionDisplay": "你最想要哪3个功能？",
+        "type": "checkbox",
+        "values": [
+          "自动生成表情包"
+        ],
+        "display": [
+          "自动生成表情包"
+        ],
+        "language": "zh"
+      },
+      "q_biggest_complaint": {
+        "question": "你对现在的聊天工具最大的意见是什么？",
+        "questionDisplay": "你对现在的聊天工具最大的意见是什么？",
+        "type": "textarea",
+        "value": "无",
+        "display": "无",
+        "language": "zh"
+      },
+      "q_new_tool_features": {
+        "question": "如果出现一个新的聊天工具，你最希望它有哪些功能？",
+        "questionDisplay": "如果出现一个新的聊天工具，你最希望它有哪些功能？",
+        "type": "textarea",
+        "value": "无",
+        "display": "无",
+        "language": "zh"
+      },
+      "q_ai_im_expectation": {
+        "question": "如果 AI 被引入即时通讯软件中，你最希望它帮助你完成什么？为什么？",
+        "questionDisplay": "如果 AI 被引入即时通讯软件中，你最希望它帮助你完成什么？为什么？",
+        "type": "textarea",
+        "value": "无",
+        "display": "无",
+        "language": "zh"
+      }
+    }
+  },
+  {
+    "id": "9293233e-489d-4f4e-b067-374a2a8c4310",
+    "submittedAt": "2026-05-14T13:33:33.309Z",
+    "ip": "127.0.0.1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0",
+    "meta": {
+      "language": "zh",
+      "url": "https://logs-exempt-realtors-jon.trycloudflare.com/?lang=zh",
+      "submittedClientAt": "2026-05-14T13:33:32.724Z"
+    },
+    "answers": {
+      "q_age": {
+        "question": "年龄",
+        "questionDisplay": "年龄",
+        "type": "text",
+        "value": "21",
+        "display": "21",
+        "language": "zh"
+      },
+      "q_identity": {
+        "question": "在校身份",
+        "questionDisplay": "在校身份",
+        "type": "radio",
+        "value": "硕士研究生（大学院修士課程）",
+        "display": "硕士研究生（大学院修士課程）",
+        "language": "zh"
+      },
+      "q_master_school": {
+        "question": "【硕士研究生限定】所属研究科",
+        "questionDisplay": "【硕士研究生限定】所属研究科",
+        "type": "radio",
+        "value": "文学研究科",
+        "display": "文学研究科",
+        "language": "zh"
+      },
+      "q_gender": {
+        "question": "性别",
+        "questionDisplay": "性别",
+        "type": "radio",
+        "value": "女",
+        "display": "女",
+        "language": "zh"
+      },
+      "q_nationality": {
+        "question": "国籍",
+        "questionDisplay": "国籍",
+        "type": "text",
+        "value": "中国",
+        "display": "中国",
+        "language": "zh"
+      },
+      "q_current_apps": {
+        "question": "你正在使用的即时通讯社交软件有哪些？",
+        "questionDisplay": "你正在使用的即时通讯社交软件有哪些？",
+        "type": "checkbox",
+        "values": [
+          "Instagram",
+          "LINE"
+        ],
+        "display": [
+          "Instagram",
+          "LINE"
+        ],
+        "language": "zh"
+      },
+      "q_most_frequent": {
+        "question": "你最频繁使用的软件是？",
+        "questionDisplay": "你最频繁使用的软件是？",
+        "type": "radio",
+        "value": "LINE",
+        "display": "LINE",
+        "language": "zh"
+      },
+      "q_app_count": {
+        "question": "你同时使用几款即时通讯软件？",
+        "questionDisplay": "你同时使用几款即时通讯软件？",
+        "type": "radio",
+        "value": "3个",
+        "display": "3个",
+        "language": "zh"
+      },
+      "q_daily_usage": {
+        "question": "平均每日使用时长",
+        "questionDisplay": "平均每日使用时长",
+        "type": "radio",
+        "value": "3～5小时",
+        "display": "3～5小时",
+        "language": "zh"
+      },
+      "q_line_scenes": {
+        "question": "你使用LINE的主要场景？",
+        "questionDisplay": "你使用LINE的主要场景？",
+        "type": "checkbox",
+        "values": [
+          "贴图/表情包互动",
+          "支付、生活服务"
+        ],
+        "display": [
+          "贴图/表情包互动",
+          "支付、生活服务"
+        ],
+        "language": "zh"
+      },
+      "q_line_favorite": {
+        "question": "你最喜欢LINE的功能？",
+        "questionDisplay": "你最喜欢LINE的功能？",
+        "type": "radio",
+        "value": "多设备同步",
+        "display": "多设备同步",
+        "language": "zh"
+      },
+      "q_line_input_ratio": {
+        "question": "你在LINE中打字、表情、语音的使用比例？",
+        "questionDisplay": "你在LINE中打字、表情、语音的使用比例？",
+        "type": "radio",
+        "value": "语音最多",
+        "display": "语音最多",
+        "language": "zh"
+      },
+      "q_line_typing_burden": {
+        "question": "在LINE聊天时，你是否觉得打字有负担、想减少输入？",
+        "questionDisplay": "在LINE聊天时，你是否觉得打字有负担、想减少输入？",
+        "type": "radio",
+        "value": "喜欢打字",
+        "display": "喜欢打字",
+        "language": "zh"
+      },
+      "q_line_dislike": {
+        "question": "你对LINE最不满意的一点是？",
+        "questionDisplay": "你对LINE最不满意的一点是？",
+        "type": "radio",
+        "value": "广告多",
+        "display": "广告多",
+        "language": "zh"
+      },
+      "q_instagram_purpose": {
+        "question": "你使用IG的主要目的？",
+        "questionDisplay": "你使用IG的主要目的？",
+        "type": "checkbox",
+        "values": [
+          "浏览动态/新闻"
+        ],
+        "display": [
+          "浏览动态/新闻"
+        ],
+        "language": "zh"
+      },
+      "q_instagram_favorite": {
+        "question": "你最喜欢IG的独有特色？",
+        "questionDisplay": "你最喜欢IG的独有特色？",
+        "type": "radio",
+        "value": "Reels 短视频",
+        "display": "Reels 短视频",
+        "language": "zh"
+      },
+      "q_instagram_chat_or_content": {
+        "question": "你在IG中聊天多还是刷内容多？",
+        "questionDisplay": "你在IG中聊天多还是刷内容多？",
+        "type": "radio",
+        "value": "刷内容为主",
+        "display": "刷内容为主",
+        "language": "zh"
+      },
+      "q_instagram_typing_burden": {
+        "question": "在IG私信里，你觉得打字麻烦、影响效率吗？",
+        "questionDisplay": "在IG私信里，你觉得打字麻烦、影响效率吗？",
+        "type": "radio",
+        "value": "喜欢打字",
+        "display": "喜欢打字",
+        "language": "zh"
+      },
+      "q_instagram_dislike": {
+        "question": "你对IG最不满意的是？",
+        "questionDisplay": "你对IG最不满意的是？",
+        "type": "radio",
+        "value": "算法推荐乱",
+        "display": "算法推荐乱",
+        "language": "zh"
+      },
+      "q_chat_pain": {
+        "question": "你在聊天中最烦恼的是？",
+        "questionDisplay": "你在聊天中最烦恼的是？",
+        "type": "checkbox",
+        "values": [
+          "回复消息不知如何措辞"
+        ],
+        "display": [
+          "回复消息不知如何措辞"
+        ],
+        "language": "zh"
+      },
+      "q_priority_problem": {
+        "question": "你最想优先解决哪一个？",
+        "questionDisplay": "你最想优先解决哪一个？",
+        "type": "radio",
+        "value": "自动翻译",
+        "display": "自动翻译",
+        "language": "zh"
+      },
+      "q_schedule_management": {
+        "question": "你目前如何管理日程与待办事项？",
+        "questionDisplay": "你目前如何管理日程与待办事项？",
+        "type": "checkbox",
+        "values": [
+          "纸质手账/便签",
+          "主要靠记忆"
+        ],
+        "display": [
+          "纸质手账/便签",
+          "主要靠记忆"
+        ],
+        "language": "zh"
+      },
+      "q_ai_reply_suggestion": {
+        "question": "你希望AI根据上下文自动推荐回复，点一下就发送吗？",
+        "questionDisplay": "你希望AI根据上下文自动推荐回复，点一下就发送吗？",
+        "type": "radio",
+        "value": "不希望",
+        "display": "不希望",
+        "language": "zh"
+      },
+      "q_ai_sentence_complete": {
+        "question": "你希望打几个字AI就自动补全完整句子吗？",
+        "questionDisplay": "你希望打几个字AI就自动补全完整句子吗？",
+        "type": "radio",
+        "value": "希望",
+        "display": "希望",
+        "language": "zh"
+      },
+      "q_ai_meme": {
+        "question": "你希望AI根据聊天内容实时生成表情包吗？",
+        "questionDisplay": "你希望AI根据聊天内容实时生成表情包吗？",
+        "type": "radio",
+        "value": "希望",
+        "display": "希望",
+        "language": "zh"
+      },
+      "q_ai_background": {
+        "question": "你希望聊天背景随上下文自动切换，增加趣味性吗？",
+        "questionDisplay": "你希望聊天背景随上下文自动切换，增加趣味性吗？",
+        "type": "radio",
+        "value": "希望",
+        "display": "希望",
+        "language": "zh"
+      },
+      "q_ai_assistant_window": {
+        "question": "你希望有独立AI助手窗口，帮你处理信息、辅助聊天吗？",
+        "questionDisplay": "你希望有独立AI助手窗口，帮你处理信息、辅助聊天吗？",
+        "type": "radio",
+        "value": "希望",
+        "display": "希望",
+        "language": "zh"
+      },
+      "q_ai_memory": {
+        "question": "你希望AI记住你的习惯、任务、偏好，像个人助理吗？",
+        "questionDisplay": "你希望AI记住你的习惯、任务、偏好，像个人助理吗？",
+        "type": "radio",
+        "value": "希望",
+        "display": "希望",
+        "language": "zh"
+      },
+      "q_ai_context_popup": {
+        "question": "当聊天提到时间/地点/计划时，AI自动弹出：设置提醒？查地铁？建议起床/出门时间？你希望吗？",
+        "questionDisplay": "当聊天提到时间/地点/计划时，AI自动弹出：设置提醒？查地铁？建议起床/出门时间？你希望吗？",
+        "type": "radio",
+        "value": "希望",
+        "display": "希望",
+        "language": "zh"
+      },
+      "q_ai_auto_actions": {
+        "question": "你希望AI自动帮你做什么？",
+        "questionDisplay": "你希望AI自动帮你做什么？",
+        "type": "checkbox",
+        "values": [
+          "计算出行时间",
+          "设置闹钟、提醒、日程",
+          "翻译对话",
+          "总结聊天重点"
+        ],
+        "display": [
+          "计算出行时间",
+          "设置闹钟、提醒、日程",
+          "翻译对话",
+          "总结聊天重点"
+        ],
+        "language": "zh"
+      },
+      "q_privacy_care": {
+        "question": "你在意聊天隐私吗？",
+        "questionDisplay": "你在意聊天隐私吗？",
+        "type": "radio",
+        "value": "在意",
+        "display": "在意",
+        "language": "zh"
+      },
+      "q_allow_context": {
+        "question": "为了AI智能服务，你允许读取聊天上下文吗？",
+        "questionDisplay": "为了AI智能服务，你允许读取聊天上下文吗？",
+        "type": "radio",
+        "value": "可以接受",
+        "display": "可以接受",
+        "language": "zh"
+      },
+      "q_bad_network": {
+        "question": "你是否经常遇到网络差、消息发不出去的情况？（如郊外、地下、club、活动现场等）",
+        "questionDisplay": "你是否经常遇到网络差、消息发不出去的情况？（如郊外、地下、club、活动现场等）",
+        "type": "radio",
+        "value": "偶尔遇到",
+        "display": "偶尔遇到",
+        "language": "zh"
+      },
+      "q_need_offline_chat": {
+        "question": "你是否需要一款在没有网络的情况下，也能正常发送消息的聊天工具？",
+        "questionDisplay": "你是否需要一款在没有网络的情况下，也能正常发送消息的聊天工具？",
+        "type": "radio",
+        "value": "需要",
+        "display": "需要",
+        "language": "zh"
+      },
+      "q_ai_operate_phone": {
+        "question": "你希望聊天工具里的AI可以操作你的手机、帮你执行功能吗？（如打开地图、设置闹钟、发送信息）",
+        "questionDisplay": "你希望聊天工具里的AI可以操作你的手机、帮你执行功能吗？（如打开地图、设置闹钟、发送信息）",
+        "type": "radio",
+        "value": "一般",
+        "display": "一般",
+        "language": "zh"
+      },
+      "q_accept_phone_data": {
+        "question": "你接受AI调用你的手机的日历、定位、相册吗？",
+        "questionDisplay": "你接受AI调用你的手机的日历、定位、相册吗？",
+        "type": "radio",
+        "value": "有点担心",
+        "display": "有点担心",
+        "language": "zh"
+      },
+      "q_software_traits": {
+        "question": "你最看重聊天软件的哪些特质？",
+        "questionDisplay": "你最看重聊天软件的哪些特质？",
+        "type": "checkbox",
+        "values": [
+          "语音/视频稳定",
+          "AI智能辅助"
+        ],
+        "display": [
+          "语音/视频稳定",
+          "AI智能辅助"
+        ],
+        "language": "zh"
+      },
+      "q_product_use_intent": {
+        "question": "如果有这款AI辅助聊天+智能助手+自动化工具，你会使用吗？",
+        "questionDisplay": "如果有这款AI辅助聊天+智能助手+自动化工具，你会使用吗？",
+        "type": "radio",
+        "value": "不确定",
+        "display": "不确定",
+        "language": "zh"
+      },
+      "q_top_three_features": {
+        "question": "你最想要哪3个功能？",
+        "questionDisplay": "你最想要哪3个功能？",
+        "type": "checkbox",
+        "values": [
+          "自动生成表情包",
+          "记忆习惯与任务"
+        ],
+        "display": [
+          "自动生成表情包",
+          "记忆习惯与任务"
+        ],
+        "language": "zh"
+      },
+      "q_biggest_complaint": {
+        "question": "你对现在的聊天工具最大的意见是什么？",
+        "questionDisplay": "你对现在的聊天工具最大的意见是什么？",
+        "type": "textarea",
+        "value": "1",
+        "display": "1",
+        "language": "zh"
+      },
+      "q_new_tool_features": {
+        "question": "如果出现一个新的聊天工具，你最希望它有哪些功能？",
+        "questionDisplay": "如果出现一个新的聊天工具，你最希望它有哪些功能？",
+        "type": "textarea",
+        "value": "1",
+        "display": "1",
+        "language": "zh"
+      },
+      "q_ai_im_expectation": {
+        "question": "如果 AI 被引入即时通讯软件中，你最希望它帮助你完成什么？为什么？",
+        "questionDisplay": "如果 AI 被引入即时通讯软件中，你最希望它帮助你完成什么？为什么？",
+        "type": "textarea",
+        "value": "1",
+        "display": "1",
+        "language": "zh"
+      }
+    }
+  },
+  {
+    "id": "9cbdf772-87ae-46ee-aa05-8e2f6b58520f",
+    "submittedAt": "2026-05-15T10:25:40.345Z",
+    "ip": "127.0.0.1",
+    "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 26_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 MicroMessenger/8.0.73(0x18004929) NetType/4G Language/zh_CN",
+    "meta": {
+      "language": "zh",
+      "url": "https://leather-removal-sao-fuji.trycloudflare.com/",
+      "submittedClientAt": "2026-05-15T10:25:39.913Z"
+    },
+    "answers": {
+      "q_age": {
+        "question": "年龄",
+        "questionDisplay": "年龄",
+        "type": "text",
+        "value": "22",
+        "display": "22",
+        "language": "zh"
+      },
+      "q_identity": {
+        "question": "在校身份",
+        "questionDisplay": "在校身份",
+        "type": "radio",
+        "value": "学部生",
+        "display": "学部生",
+        "language": "zh"
+      },
+      "q_undergrad_faculty": {
+        "question": "【学部生限定】所属学部",
+        "questionDisplay": "【学部生限定】所属学部",
+        "type": "radio",
+        "value": "政策科学部",
+        "display": "政策科学部",
+        "language": "zh"
+      },
+      "q_gender": {
+        "question": "性别",
+        "questionDisplay": "性别",
+        "type": "radio",
+        "value": "男",
+        "display": "男",
+        "language": "zh"
+      },
+      "q_nationality": {
+        "question": "国籍",
+        "questionDisplay": "国籍",
+        "type": "text",
+        "value": "china",
+        "display": "china",
+        "language": "zh"
+      },
+      "q_current_apps": {
+        "question": "你正在使用的即时通讯社交软件有哪些？",
+        "questionDisplay": "你正在使用的即时通讯社交软件有哪些？",
+        "type": "checkbox",
+        "values": [
+          "微信",
+          "Instagram",
+          "Discord",
+          "Snapchat",
+          "LINE"
+        ],
+        "display": [
+          "微信",
+          "Instagram",
+          "Discord",
+          "Snapchat",
+          "LINE"
+        ],
+        "language": "zh"
+      },
+      "q_most_frequent": {
+        "question": "你最频繁使用的软件是？",
+        "questionDisplay": "你最频繁使用的软件是？",
+        "type": "radio",
+        "value": "微信",
+        "display": "微信",
+        "language": "zh"
+      },
+      "q_app_count": {
+        "question": "你同时使用几款即时通讯软件？",
+        "questionDisplay": "你同时使用几款即时通讯软件？",
+        "type": "radio",
+        "value": "4个以上",
+        "display": "4个以上",
+        "language": "zh"
+      },
+      "q_daily_usage": {
+        "question": "平均每日使用时长",
+        "questionDisplay": "平均每日使用时长",
+        "type": "radio",
+        "value": "1～3小时",
+        "display": "1～3小时",
+        "language": "zh"
+      },
+      "q_line_scenes": {
+        "question": "你使用LINE的主要场景？",
+        "questionDisplay": "你使用LINE的主要场景？",
+        "type": "checkbox",
+        "values": [
+          "一对一私聊",
+          "班级/社团/打工群通知"
+        ],
+        "display": [
+          "一对一私聊",
+          "班级/社团/打工群通知"
+        ],
+        "language": "zh"
+      },
+      "q_line_favorite": {
+        "question": "你最喜欢LINE的功能？",
+        "questionDisplay": "你最喜欢LINE的功能？",
+        "type": "radio",
+        "value": "群公告与日程",
+        "display": "群公告与日程",
+        "language": "zh"
+      },
+      "q_line_input_ratio": {
+        "question": "你在LINE中打字、表情、语音的使用比例？",
+        "questionDisplay": "你在LINE中打字、表情、语音的使用比例？",
+        "type": "radio",
+        "value": "打字最多",
+        "display": "打字最多",
+        "language": "zh"
+      },
+      "q_line_typing_burden": {
+        "question": "在LINE聊天时，你是否觉得打字有负担、想减少输入？",
+        "questionDisplay": "在LINE聊天时，你是否觉得打字有负担、想减少输入？",
+        "type": "radio",
+        "value": "有点负担",
+        "display": "有点负担",
+        "language": "zh"
+      },
+      "q_line_dislike": {
+        "question": "你对LINE最不满意的一点是？",
+        "questionDisplay": "你对LINE最不满意的一点是？",
+        "type": "radio",
+        "value": "群聊混乱",
+        "display": "群聊混乱",
+        "language": "zh"
+      },
+      "q_wechat_scenes": {
+        "question": "你使用WeChat的主要场景？",
+        "questionDisplay": "你使用WeChat的主要场景？",
+        "type": "checkbox",
+        "values": [
+          "私聊"
+        ],
+        "display": [
+          "私聊"
+        ],
+        "language": "zh"
+      },
+      "q_wechat_rely": {
+        "question": "你最依赖微信的功能？",
+        "questionDisplay": "你最依赖微信的功能？",
+        "type": "radio",
+        "value": "微信支付",
+        "display": "微信支付",
+        "language": "zh"
+      },
+      "q_wechat_input_ratio": {
+        "question": "你在微信中打字、表情、语音的使用比例？",
+        "questionDisplay": "你在微信中打字、表情、语音的使用比例？",
+        "type": "radio",
+        "value": "语音最多",
+        "display": "语音最多",
+        "language": "zh"
+      },
+      "q_wechat_typing_burden": {
+        "question": "使用微信时，你觉得打字麻烦、影响效率吗？",
+        "questionDisplay": "使用微信时，你觉得打字麻烦、影响效率吗？",
+        "type": "radio",
+        "value": "有点麻烦",
+        "display": "有点麻烦",
+        "language": "zh"
+      },
+      "q_wechat_dislike": {
+        "question": "你对微信最不满意的是？",
+        "questionDisplay": "你对微信最不满意的是？",
+        "type": "radio",
+        "value": "无不满",
+        "display": "无不满",
+        "language": "zh"
+      },
+      "q_instagram_purpose": {
+        "question": "你使用IG的主要目的？",
+        "questionDisplay": "你使用IG的主要目的？",
+        "type": "checkbox",
+        "values": [
+          "DM私信聊天",
+          "浏览动态/新闻"
+        ],
+        "display": [
+          "DM私信聊天",
+          "浏览动态/新闻"
+        ],
+        "language": "zh"
+      },
+      "q_instagram_favorite": {
+        "question": "你最喜欢IG的独有特色？",
+        "questionDisplay": "你最喜欢IG的独有特色？",
+        "type": "radio",
+        "value": "Reels 短视频",
+        "display": "Reels 短视频",
+        "language": "zh"
+      },
+      "q_instagram_chat_or_content": {
+        "question": "你在IG中聊天多还是刷内容多？",
+        "questionDisplay": "你在IG中聊天多还是刷内容多？",
+        "type": "radio",
+        "value": "聊天为主",
+        "display": "聊天为主",
+        "language": "zh"
+      },
+      "q_instagram_typing_burden": {
+        "question": "在IG私信里，你觉得打字麻烦、影响效率吗？",
+        "questionDisplay": "在IG私信里，你觉得打字麻烦、影响效率吗？",
+        "type": "radio",
+        "value": "一般",
+        "display": "一般",
+        "language": "zh"
+      },
+      "q_instagram_dislike": {
+        "question": "你对IG最不满意的是？",
+        "questionDisplay": "你对IG最不满意的是？",
+        "type": "radio",
+        "value": "算法推荐乱",
+        "display": "算法推荐乱",
+        "language": "zh"
+      },
+      "q_snapchat_purpose": {
+        "question": "你使用Snapchat的主要目的？",
+        "questionDisplay": "你使用Snapchat的主要目的？",
+        "type": "checkbox",
+        "values": [
+          "特效拍照/短视频",
+          "阅后即焚聊天",
+          "快速好友互动"
+        ],
+        "display": [
+          "特效拍照/短视频",
+          "阅后即焚聊天",
+          "快速好友互动"
+        ],
+        "language": "zh"
+      },
+      "q_snapchat_favorite": {
+        "question": "你最喜欢Snap的独有功能？",
+        "questionDisplay": "你最喜欢Snap的独有功能？",
+        "type": "radio",
+        "value": "镜头特效(Lenses)",
+        "display": "镜头特效(Lenses)",
+        "language": "zh"
+      },
+      "q_snapchat_more_used": {
+        "question": "你在Snap里更常用？",
+        "questionDisplay": "你在Snap里更常用？",
+        "type": "radio",
+        "value": "拍照/视频",
+        "display": "拍照/视频",
+        "language": "zh"
+      },
+      "q_snapchat_typing_burden": {
+        "question": "在Snap中，你觉得打字麻烦、影响效率吗？",
+        "questionDisplay": "在Snap中，你觉得打字麻烦、影响效率吗？",
+        "type": "radio",
+        "value": "一般",
+        "display": "一般",
+        "language": "zh"
+      },
+      "q_snapchat_dislike": {
+        "question": "你对Snap最不满意的是？",
+        "questionDisplay": "你对Snap最不满意的是？",
+        "type": "radio",
+        "value": "界面复杂",
+        "display": "界面复杂",
+        "language": "zh"
+      },
+      "q_discord_scenes": {
+        "question": "你使用Discord的主要场景？",
+        "questionDisplay": "你使用Discord的主要场景？",
+        "type": "checkbox",
+        "values": [
+          "学习/兴趣社区"
+        ],
+        "display": [
+          "学习/兴趣社区"
+        ],
+        "language": "zh"
+      },
+      "q_discord_advantage": {
+        "question": "你最看重Discord的独有优势？",
+        "questionDisplay": "你最看重Discord的独有优势？",
+        "type": "radio",
+        "value": "社区自由度高",
+        "display": "社区自由度高",
+        "language": "zh"
+      },
+      "q_discord_more_used": {
+        "question": "你在Discord更常用？",
+        "questionDisplay": "你在Discord更常用？",
+        "type": "radio",
+        "value": "文字",
+        "display": "文字",
+        "language": "zh"
+      },
+      "q_discord_typing_burden": {
+        "question": "在Discord聊天时，你觉得打字麻烦、影响效率吗？",
+        "questionDisplay": "在Discord聊天时，你觉得打字麻烦、影响效率吗？",
+        "type": "radio",
+        "value": "有点麻烦",
+        "display": "有点麻烦",
+        "language": "zh"
+      },
+      "q_discord_dislike": {
+        "question": "你对Discord最不满意的是？",
+        "questionDisplay": "你对Discord最不满意的是？",
+        "type": "radio",
+        "value": "界面复杂",
+        "display": "界面复杂",
+        "language": "zh"
+      },
+      "q_chat_pain": {
+        "question": "你在聊天中最烦恼的是？",
+        "questionDisplay": "你在聊天中最烦恼的是？",
+        "type": "checkbox",
+        "values": [
+          "打字太麻烦、太慢",
+          "外语看不懂、要翻译",
+          "群消息太长、没时间看完",
+          "消息太多、找不到重要内容",
+          "回复消息不知如何措辞",
+          "忘记约定、时间、地点",
+          "手动查地图、地铁、交通",
+          "手动设置闹钟、日程、待办",
+          "多个APP来回切换",
+          "通知杂乱"
+        ],
+        "display": [
+          "打字太麻烦、太慢",
+          "外语看不懂、要翻译",
+          "群消息太长、没时间看完",
+          "消息太多、找不到重要内容",
+          "回复消息不知如何措辞",
+          "忘记约定、时间、地点",
+          "手动查地图、地铁、交通",
+          "手动设置闹钟、日程、待办",
+          "多个APP来回切换",
+          "通知杂乱"
+        ],
+        "language": "zh"
+      },
+      "q_priority_problem": {
+        "question": "你最想优先解决哪一个？",
+        "questionDisplay": "你最想优先解决哪一个？",
+        "type": "radio",
+        "value": "消息整合，不切换APP",
+        "display": "消息整合，不切换APP",
+        "language": "zh"
+      },
+      "q_schedule_management": {
+        "question": "你目前如何管理日程与待办事项？",
+        "questionDisplay": "你目前如何管理日程与待办事项？",
+        "type": "checkbox",
+        "values": [
+          "主要靠记忆"
+        ],
+        "display": [
+          "主要靠记忆"
+        ],
+        "language": "zh"
+      },
+      "q_ai_reply_suggestion": {
+        "question": "你希望AI根据上下文自动推荐回复，点一下就发送吗？",
+        "questionDisplay": "你希望AI根据上下文自动推荐回复，点一下就发送吗？",
+        "type": "radio",
+        "value": "希望",
+        "display": "希望",
+        "language": "zh"
+      },
+      "q_ai_sentence_complete": {
+        "question": "你希望打几个字AI就自动补全完整句子吗？",
+        "questionDisplay": "你希望打几个字AI就自动补全完整句子吗？",
+        "type": "radio",
+        "value": "希望",
+        "display": "希望",
+        "language": "zh"
+      },
+      "q_ai_meme": {
+        "question": "你希望AI根据聊天内容实时生成表情包吗？",
+        "questionDisplay": "你希望AI根据聊天内容实时生成表情包吗？",
+        "type": "radio",
+        "value": "希望",
+        "display": "希望",
+        "language": "zh"
+      },
+      "q_ai_background": {
+        "question": "你希望聊天背景随上下文自动切换，增加趣味性吗？",
+        "questionDisplay": "你希望聊天背景随上下文自动切换，增加趣味性吗？",
+        "type": "radio",
+        "value": "希望",
+        "display": "希望",
+        "language": "zh"
+      },
+      "q_ai_assistant_window": {
+        "question": "你希望有独立AI助手窗口，帮你处理信息、辅助聊天吗？",
+        "questionDisplay": "你希望有独立AI助手窗口，帮你处理信息、辅助聊天吗？",
+        "type": "radio",
+        "value": "希望",
+        "display": "希望",
+        "language": "zh"
+      },
+      "q_ai_memory": {
+        "question": "你希望AI记住你的习惯、任务、偏好，像个人助理吗？",
+        "questionDisplay": "你希望AI记住你的习惯、任务、偏好，像个人助理吗？",
+        "type": "radio",
+        "value": "希望",
+        "display": "希望",
+        "language": "zh"
+      },
+      "q_ai_context_popup": {
+        "question": "当聊天提到时间/地点/计划时，AI自动弹出：设置提醒？查地铁？建议起床/出门时间？你希望吗？",
+        "questionDisplay": "当聊天提到时间/地点/计划时，AI自动弹出：设置提醒？查地铁？建议起床/出门时间？你希望吗？",
+        "type": "radio",
+        "value": "希望",
+        "display": "希望",
+        "language": "zh"
+      },
+      "q_ai_auto_actions": {
+        "question": "你希望AI自动帮你做什么？",
+        "questionDisplay": "你希望AI自动帮你做什么？",
+        "type": "checkbox",
+        "values": [
+          "提取关键信息（时间/地点/人物）"
+        ],
+        "display": [
+          "提取关键信息（时间/地点/人物）"
+        ],
+        "language": "zh"
+      },
+      "q_privacy_care": {
+        "question": "你在意聊天隐私吗？",
+        "questionDisplay": "你在意聊天隐私吗？",
+        "type": "radio",
+        "value": "在意",
+        "display": "在意",
+        "language": "zh"
+      },
+      "q_allow_context": {
+        "question": "为了AI智能服务，你允许读取聊天上下文吗？",
+        "questionDisplay": "为了AI智能服务，你允许读取聊天上下文吗？",
+        "type": "radio",
+        "value": "可以接受",
+        "display": "可以接受",
+        "language": "zh"
+      },
+      "q_bad_network": {
+        "question": "你是否经常遇到网络差、消息发不出去的情况？（如郊外、地下、club、活动现场等）",
+        "questionDisplay": "你是否经常遇到网络差、消息发不出去的情况？（如郊外、地下、club、活动现场等）",
+        "type": "radio",
+        "value": "偶尔遇到",
+        "display": "偶尔遇到",
+        "language": "zh"
+      },
+      "q_need_offline_chat": {
+        "question": "你是否需要一款在没有网络的情况下，也能正常发送消息的聊天工具？",
+        "questionDisplay": "你是否需要一款在没有网络的情况下，也能正常发送消息的聊天工具？",
+        "type": "radio",
+        "value": "需要",
+        "display": "需要",
+        "language": "zh"
+      },
+      "q_ai_operate_phone": {
+        "question": "你希望聊天工具里的AI可以操作你的手机、帮你执行功能吗？（如打开地图、设置闹钟、发送信息）",
+        "questionDisplay": "你希望聊天工具里的AI可以操作你的手机、帮你执行功能吗？（如打开地图、设置闹钟、发送信息）",
+        "type": "radio",
+        "value": "一般",
+        "display": "一般",
+        "language": "zh"
+      },
+      "q_accept_phone_data": {
+        "question": "你接受AI调用你的手机的日历、定位、相册吗？",
+        "questionDisplay": "你接受AI调用你的手机的日历、定位、相册吗？",
+        "type": "radio",
+        "value": "可以接受",
+        "display": "可以接受",
+        "language": "zh"
+      },
+      "q_software_traits": {
+        "question": "你最看重聊天软件的哪些特质？",
+        "questionDisplay": "你最看重聊天软件的哪些特质？",
+        "type": "checkbox",
+        "values": [
+          "隐私安全"
+        ],
+        "display": [
+          "隐私安全"
+        ],
+        "language": "zh"
+      },
+      "q_product_use_intent": {
+        "question": "如果有这款AI辅助聊天+智能助手+自动化工具，你会使用吗？",
+        "questionDisplay": "如果有这款AI辅助聊天+智能助手+自动化工具，你会使用吗？",
+        "type": "radio",
+        "value": "可能会",
+        "display": "可能会",
+        "language": "zh"
+      },
+      "q_top_three_features": {
+        "question": "你最想要哪3个功能？",
+        "questionDisplay": "你最想要哪3个功能？",
+        "type": "checkbox",
+        "values": [
+          "AI一键回复，少打字",
+          "智能背景切换",
+          "独立AI助手"
+        ],
+        "display": [
+          "AI一键回复，少打字",
+          "智能背景切换",
+          "独立AI助手"
+        ],
+        "language": "zh"
+      },
+      "q_biggest_complaint": {
+        "question": "你对现在的聊天工具最大的意见是什么？",
+        "questionDisplay": "你对现在的聊天工具最大的意见是什么？",
+        "type": "textarea",
+        "value": "1",
+        "display": "1",
+        "language": "zh"
+      },
+      "q_new_tool_features": {
+        "question": "如果出现一个新的聊天工具，你最希望它有哪些功能？",
+        "questionDisplay": "如果出现一个新的聊天工具，你最希望它有哪些功能？",
+        "type": "textarea",
+        "value": "1",
+        "display": "1",
+        "language": "zh"
+      },
+      "q_ai_im_expectation": {
+        "question": "如果 AI 被引入即时通讯软件中，你最希望它帮助你完成什么？为什么？",
+        "questionDisplay": "如果 AI 被引入即时通讯软件中，你最希望它帮助你完成什么？为什么？",
+        "type": "textarea",
+        "value": "1",
+        "display": "1",
+        "language": "zh"
+      }
+    }
+  }
+]

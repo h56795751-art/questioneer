@@ -1,0 +1,10 @@
+{
+  "name": "ritsumeikan-ai-chat-survey",
+  "version": "1.0.0",
+  "description": "AI chat tool questionnaire system for Ritsumeikan University",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "private": true
+}

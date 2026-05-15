@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Chat Survey</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body class="survey-page">
+  <main id="landingView" class="landing-shell">
+    <section class="landing-card">
+      <div class="landing-language">
+        <span data-ui="chooseLanguage">选择语言</span>
+        <div id="landingLanguageSwitch" class="language-switch prominent"></div>
+      </div>
+      <p class="eyebrow" data-ui="subtitle">立命馆大学专用 · 最终正式版</p>
+      <h1 data-ui="title">AI 聊天工具市场调研问卷</h1>
+      <p class="landing-copy" data-ui="landingDescription"></p>
+      <div class="landing-bottom">
+        <aside class="landing-qr" aria-label="Survey QR code">
+          <div class="landing-qr-image" id="landingQrImage"></div>
+          <div>
+            <strong data-ui="qrLabel">扫码访问地址</strong>
+            <p id="landingQrUrl"></p>
+          </div>
+        </aside>
+        <div class="landing-start">
+          <div class="time-box" data-ui="timeNotice">预计完成问卷需10分钟</div>
+          <button id="startButton" class="primary-button start-button" type="button" data-ui="start">开始</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <section id="surveyView" class="hidden">
+    <header class="survey-top">
+      <div>
+        <p class="eyebrow" data-ui="subtitle">立命馆大学专用 · 最终正式版</p>
+        <h1 data-ui="title">AI 聊天工具市场调研问卷</h1>
+      </div>
+      <div id="surveyLanguageSwitch" class="language-switch compact"></div>
+    </header>
+
+    <main class="layout survey-layout-clean">
+    <aside class="progress-panel" aria-label="Progress">
+      <div class="progress-ring">
+        <strong id="progressText">0%</strong>
+        <span data-ui="progress">完成度</span>
+      </div>
+      <div class="progress-track"><span id="progressBar"></span></div>
+      <nav id="sectionNav" class="section-nav hidden"></nav>
+    </aside>
+
+    <form id="surveyForm" class="survey-form" novalidate>
+      <div id="formRoot"></div>
+      <div class="submit-panel">
+        <button id="prevButton" class="ghost-button" type="button" data-ui="previous">上一页</button>
+        <p id="formMessage" class="form-message" aria-live="polite"></p>
+        <button id="nextButton" class="primary-button" type="button" data-ui="next">下一页</button>
+        <button id="submitButton" class="primary-button hidden" type="submit" data-ui="submit">提交问卷</button>
+      </div>
+    </form>
+    </main>
+  </section>
+
+  <main id="successView" class="success-shell hidden">
+    <section class="success-card">
+      <p class="eyebrow" data-ui="successTitle">提交成功</p>
+      <h1 data-ui="successThanks">感谢您认真完成本次问卷调查，您的反馈对我们非常重要，祝您生活愉快！</h1>
+    </section>
+  </main>
+
+  <script src="/questions.js"></script>
+  <script src="/i18n.js"></script>
+  <script src="/survey.js"></script>
+</body>
+</html>
